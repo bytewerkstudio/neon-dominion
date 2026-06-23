@@ -1,0 +1,77 @@
+{
+  "title": "Neon Dominion",
+  "studio": "Bytewerk Studio",
+  "version": "1.01.1",
+  "price": {
+    "amount": 20,
+    "currency": "EUR"
+  },
+  "platform": [
+    "Windows 10 x64",
+    "Windows 11 x64"
+  ],
+  "releaseModel": [
+    "offline",
+    "no DRM",
+    "no account",
+    "no in-app purchases"
+  ],
+  "installer": "release/NeonDominionSetup-1.01.1.exe",
+  "portableExecutable": "release/NeonDominion-1.01.1-x64.exe",
+  "descriptions": {
+    "de": {
+      "short": "Erobere feindliche Kerne in einem schnellen Neon-Tech Tower-Conquest Strategiespiel.",
+      "long": "Neon Dominion ist ein taktisches 2D-Strategiespiel von Bytewerk Studio. Du kontrollierst blaue Energiekerne, leitest Energie ueber Relays, uebernimmst neutrale Knoten und brichst rote Netzwerke mit praezisen Angriffsrouten. Die v1.01.1 Kampagnenfassung enthaelt dreissig handgebaute Missionen, Tutorial-Hinweise, lokale Speicherstaende, Overdrive, Missionswertung, Credits, ein Upgrade-Labor mit fuenf Gameplay-Upgrades, lokale Erfolge, Kampagnenstatistiken und einen Offline-Windows-Installer ohne Login, DRM oder In-App-Kaeufe."
+    },
+    "en": {
+      "short": "Capture hostile cores in a fast neon-tech tower-conquest strategy game.",
+      "long": "Neon Dominion is a tactical 2D strategy game by Bytewerk Studio. You command blue energy cores, route power through relays, capture neutral nodes, and break red networks with precise attack paths. The v1.01.1 campaign build includes thirty hand-built missions, tutorial guidance, local saves, Overdrive, mission ratings, credits, an Upgrade Lab with five gameplay upgrades, local achievements, campaign stat tracking, and an offline Windows installer with no login, DRM, or in-app purchases."
+    }
+  },
+  "screenshots": [
+    {
+      "label": "Branded Main Menu",
+      "path": "docs/production/v1011-packaged-branded-menu.png",
+      "purpose": "Shows the Neon Dominion title, Bytewerk Studio branding, version, and premium menu presentation."
+    },
+    {
+      "label": "Mission Select",
+      "path": "docs/production/v1011-packaged-mission-select-30.png",
+      "purpose": "Shows the thirty-mission campaign build, campaign lock state, and mission card presentation."
+    },
+    {
+      "label": "Mission 30 Arena",
+      "path": "docs/production/v1011-packaged-mission-30-start.png",
+      "purpose": "Shows the final Bytewerk Dominion arena running in the packaged Windows app."
+    },
+    {
+      "label": "Tutorial Start",
+      "path": "docs/production/v1011-tutorial-start.png",
+      "purpose": "Shows first-time player onboarding and the readable neon tactical playfield."
+    },
+    {
+      "label": "Achievements",
+      "path": "docs/production/v1011-packaged-achievements.png",
+      "purpose": "Shows local achievement unlocks and campaign stat tracking in the packaged Windows app."
+    },
+    {
+      "label": "Upgrade Lab",
+      "path": "docs/production/v1011-packaged-upgrade-lab-extended.png",
+      "purpose": "Shows credit spending and five gameplay upgrade branches in the packaged Windows app."
+    }
+  ],
+  "systemRequirements": {
+    "minimum": {
+      "os": "Windows 10 or Windows 11, 64-bit",
+      "cpu": "Dual-core 2.4 GHz or better",
+      "memory": "4 GB RAM",
+      "gpu": "WebGL-capable graphics hardware",
+      "storage": "500 MB available storage"
+    }
+  },
+  "commercialNotes": [
+    "Current package is a polished thirty-mission campaign build prepared for balancing and final asset review.",
+    "Assets are original project-generated or code-native; keep asset credits updated before public sale.",
+    "Recommended target price is 20 EUR after additional campaign and balancing work."
+  ]
+}

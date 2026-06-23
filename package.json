@@ -1,0 +1,86 @@
+{
+  "name": "neon-dominion",
+  "version": "1.1.1",
+  "description": "Neon Dominion by Bytewerk Studio - a premium neon-tech tower-conquest strategy game.",
+  "author": "Bytewerk Studio",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "electron:dev": "cross-env NODE_ENV=development concurrently -k \"vite --host 127.0.0.1\" \"wait-on tcp:5173 && electron .\"",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc && vite build && tsc -p tsconfig.electron.json",
+    "package:win": "npm run build && electron-builder --win nsis portable",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "electron-store": "^10.1.0",
+    "lucide-react": "^1.21.0",
+    "phaser": "^3.90.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^6.0.3",
+    "concurrently": "^9.2.0",
+    "cross-env": "^7.0.3",
+    "electron": "^42.4.1",
+    "electron-builder": "^26.0.12",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.8.3",
+    "vite": "^8.0.16",
+    "vitest": "^4.1.9",
+    "wait-on": "^8.0.3"
+  },
+  "build": {
+    "appId": "studio.bytewerk.neondominion",
+    "productName": "Neon Dominion",
+    "icon": "build/icon.ico",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "legalTrademarks": "Neon Dominion and Bytewerk Studio are trademarks of Bytewerk Studio.",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "NeonDominion-1.01.1-${arch}.${ext}"
+    },
+    "nsis": {
+      "artifactName": "NeonDominionSetup-1.01.1.exe",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Neon Dominion"
+    }
+  }
+}

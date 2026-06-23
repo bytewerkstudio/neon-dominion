@@ -1,0 +1,17 @@
+/node_modules/
+/dist/
+/dist-electron/
+/release/
+/.vite/
+/.superpowers/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+*.pem
+*.exe
+*.blockmap
+*.asar
